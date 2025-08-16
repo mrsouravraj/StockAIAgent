@@ -24,7 +24,7 @@ setup(
     description="An intelligent stock analysis system for Indian markets",
     long_description=read_readme(),
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/StockAIAgent",
+    url="https://github.com/mrsouravraj/StockAIAgent",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -71,6 +71,6 @@ setup(
     },
     keywords="stock analysis, ai, machine learning, finance, investment, indian markets",
     project_urls={
-        "Source": "https://github.com/yourusername/StockAIAgent",
+        "Source": "https://github.com/mrsouravraj/StockAIAgent",
     },
 )
