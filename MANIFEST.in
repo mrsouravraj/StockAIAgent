@@ -1,0 +1,25 @@
+include README.md
+include LICENSE
+include requirements.txt
+include .env.example
+include test_system.py
+include main.py
+
+recursive-include ai_engine *.py
+recursive-include data_collectors *.py
+recursive-include automation *.py
+recursive-include dashboard *.py
+recursive-include api *.py
+
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
+recursive-exclude * .DS_Store
+recursive-exclude * .git
+recursive-exclude * .gitignore
+recursive-exclude * .env
+recursive-exclude * venv
+recursive-exclude * .venv
+recursive-exclude * *.log
+recursive-exclude * *.db
+recursive-exclude * *.sqlite
+recursive-exclude * *.sqlite3
